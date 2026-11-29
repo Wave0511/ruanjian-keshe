@@ -1,0 +1,180 @@
+[
+  {
+    "name": "OPPO_ColorOS_给长辈的玩机指南.pdf",
+    "pages": 21,
+    "chars": 1200,
+    "no_text_pages": [
+      3,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20
+    ],
+    "size": 39388408
+  },
+  {
+    "name": "TP-LINK_WiFi6_无线路由器.pdf",
+    "pages": 87,
+    "chars": 36626,
+    "no_text_pages": [],
+    "size": 15168189
+  },
+  {
+    "name": "创想三维_Ender3_V3_SE_中文用户手册.pdf",
+    "pages": 27,
+    "chars": 7430,
+    "no_text_pages": [],
+    "size": 42648940
+  },
+  {
+    "name": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南.pdf",
+    "pages": 148,
+    "chars": 78375,
+    "no_text_pages": [
+      1
+    ],
+    "size": 10879387
+  },
+  {
+    "name": "华为_WATCH_GT4.pdf",
+    "pages": 60,
+    "chars": 40460,
+    "no_text_pages": [],
+    "size": 2112497
+  },
+  {
+    "name": "大疆_DJI_Mic2_中文用户手册.pdf",
+    "pages": 29,
+    "chars": 9609,
+    "no_text_pages": [],
+    "size": 3941917
+  },
+  {
+    "name": "大疆_Mini_4_Pro.pdf",
+    "pages": 110,
+    "chars": 63142,
+    "no_text_pages": [
+      95
+    ],
+    "size": 29206476
+  },
+  {
+    "name": "大疆_Osmo_Action_5_Pro.pdf",
+    "pages": 35,
+    "chars": 10719,
+    "no_text_pages": [],
+    "size": 2930935
+  },
+  {
+    "name": "大疆_Osmo_Pocket_3.pdf",
+    "pages": 38,
+    "chars": 18320,
+    "no_text_pages": [],
+    "size": 6103476
+  },
+  {
+    "name": "奔图_P3300系列_中文用户指南.pdf",
+    "pages": 116,
+    "chars": 60341,
+    "no_text_pages": [
+      116
+    ],
+    "size": 5227815
+  },
+  {
+    "name": "宇树_G1_官方手册页面图像_离线汇编.pdf",
+    "pages": 27,
+    "chars": 0,
+    "no_text_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "size": 11936668
+  },
+  {
+    "name": "石头_G10S_Pro.pdf",
+    "pages": 25,
+    "chars": 12341,
+    "no_text_pages": [],
+    "size": 4672558
+  },
+  {
+    "name": "美的_MB-FB40E551_智能电饭煲.pdf",
+    "pages": 17,
+    "chars": 0,
+    "no_text_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "size": 11968903
+  },
+  {
+    "name": "联想_ThinkPad_X1_Carbon_Gen12.pdf",
+    "pages": 134,
+    "chars": 94973,
+    "no_text_pages": [
+      2,
+      3
+    ],
+    "size": 9400963
+  },
+  {
+    "name": "问界_M9_智能座舱与车辆操作_官方手册章节摘录.pdf",
+    "pages": 190,
+    "chars": 137602,
+    "no_text_pages": [],
+    "size": 30915194
+  },
+  {
+    "name": "问界_M9_辅助驾驶与泊车_官方手册章节摘录.pdf",
+    "pages": 178,
+    "chars": 186670,
+    "no_text_pages": [],
+    "size": 11429983
+  }
+]

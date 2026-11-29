@@ -1,0 +1,9 @@
+# Local credentials and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+Thumbs.db
+Desktop.ini
+# Application-generated files are excluded in product-agent/.gitignore.

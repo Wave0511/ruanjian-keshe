@@ -1,0 +1,20 @@
+{
+  "source": "D:\\relinkagent",
+  "files": [
+    "app/__init__.py",
+    "app/api.py",
+    "core/__init__.py",
+    "core/llm/__init__.py",
+    "core/llm/gateway.py",
+    "core/knowledge/lightweight_rag.py",
+    "frontend/src/style.css",
+    "frontend/src/details.css",
+    "frontend/src/main.tsx",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/index.html",
+    "frontend/tsconfig.json",
+    "frontend/vite.config.ts",
+    "frontend/playwright.config.ts"
+  ]
+}

@@ -1,0 +1,8 @@
+# Preserve original course documents and product manuals byte-for-byte.
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
